@@ -1,5 +1,5 @@
 #Input
-orbit_height=500000 #meters
+orbit_height=float(input("Enter Orbit Height in Meters: "))
 
 #variables
 r=orbit_height+6371000 #converts orbit height to orbital radius
