@@ -1,3 +1,4 @@
+from math import sqrt
 operation = input("Choose Circular Orbit (C) or Elliptical Orbit (E): ").strip().lower()
 
 #global variables
@@ -24,7 +25,7 @@ elif operation == "e":
     apoapsis_r=apoapsis+6371000
     periapsis_r=periapsis+6371000
     semi_major_axis=(apoapsis_r+periapsis_r)/2
-    v=pow(earth_gp*((2/apoapsis_r)-(1/semi_major_axis)), 0.5)
+    v=sqrt(earth_gp*((2/r)-(1/semi_major_axis)))
     print("Estimated Orbital Velocity:", round(v, 3), "m/s")
                         
 
