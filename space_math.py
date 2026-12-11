@@ -1,15 +1,22 @@
-def orbital_velocity():
-    r=orbit_height+6371000
-    earth_gp=(3.986004418*(pow(10, 14)))
+operation = input("Choose Circular Orbit (C): ").strip().lower()
+
+#global variables
+orbit_height=float(input("Enter Orbit Height in Meters: "))
+r=orbit_height+6371000
+earth_gp=(3.986004418*(pow(10, 14)))
+
+def orbital_period():
+    t=2*3.141592653589793*pow(r, 1.5)/pow(earth_gp, 0.5)
+    print("Estimated Orbital Period:", round(t/60, 3), "minutes")
+
+def orbital_velocity(): #orbital velocity for a circular orbit
     earth_gpr=(earth_gp/r) #first half of the orbital velocity equation
     v=pow(earth_gpr, 0.5) #second half of orbital velocity equation
     print("Estimated Orbital Velocity:", round(v, 3), "m/s")
 
-operation = input("Choose Circular Orbit (C): ").strip().lower()
-
 if operation == "c":
-    orbit_height=float(input("Enter Orbit Height in Meters: "))
     orbital_velocity()
+    orbital_period()
 
 
 
