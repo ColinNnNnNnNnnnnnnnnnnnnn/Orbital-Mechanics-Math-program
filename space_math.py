@@ -1,4 +1,4 @@
-operation = input("Choose Circular Orbit (C): ").strip().lower()
+operation = input("Choose Circular Orbit (C) or Elliptical Orbit (E): ").strip().lower()
 
 #global variables
 orbit_height=float(input("Enter Orbit Height in Meters: "))
@@ -18,5 +18,14 @@ if operation == "c":
     orbital_velocity()
     orbital_period()
 
+elif operation == "e":
+    apoapsis=float(input("Enter Apopapsis in Meters: "))
+    periapsis=float(input("Enter Periapsis in Meters: "))
+    apoapsis_r=apoapsis+6371000
+    periapsis_r=periapsis+6371000
+    semi_major_axis=(apoapsis_r+periapsis_r)/2
+    v=pow(earth_gp*((2/apoapsis_r)-(1/semi_major_axis)), 0.5)
+    print("Estimated Orbital Velocity:", round(v, 3), "m/s")
+                        
 
 
