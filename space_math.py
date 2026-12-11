@@ -2,7 +2,7 @@ from math import sqrt
 operation = input("Choose Circular Orbit (C) or Elliptical Orbit (E): ").strip().lower()
 
 #global variables
-orbit_height=float(input("Enter Orbit Height in Meters: "))
+orbit_height=float(input("Enter Current Orbit Height in Meters: "))
 r=orbit_height+6371000
 earth_gp=(3.986004418*(pow(10, 14)))
 
